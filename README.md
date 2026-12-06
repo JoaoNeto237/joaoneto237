@@ -1,7 +1,7 @@
 ## Olá! Eu sou o João Cunha
 
 
-- 🔭 Desenvolvedor Full-Stack freelancer e Trainee em IA
+- 🔭 Desenvolvedor Full-Stack freelancer 
 - 🌱 Aprimorando meus conhecimentos em JavaScript|TypeScript no momento
 - 📫 Contate-me no email: joaoscunha123@gmail.com
 <div style="display: inline_block"><br>
